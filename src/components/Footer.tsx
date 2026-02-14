@@ -9,7 +9,7 @@ const footerLinks = {
     { name: "Code of Conduct", href: "/coc" },
   ],
   resources: [
-    { name: "Docs", href: "" },
+    { name: "Docs", href: "https://github.com/pyworldwide/docs" },
     { name: "Guides", href: "" },
     { name: "Blog", href: "" },
     { name: "FAQ", href: "" },
